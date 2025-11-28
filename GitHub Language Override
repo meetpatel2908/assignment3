@@ -1,0 +1,10 @@
+Tell GitHub's linguist to ignore certain files (e.g., generated build artifacts)
+
+This isn't necessary for your project but is good practice.
+
+/node_modules/ linguist-generated
+/package-lock.json linguist-generated
+
+Tell GitHub to treat JavaScript files in this project as a Node.js project.
+
+*.js linguist-language=Node
